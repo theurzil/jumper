@@ -25,5 +25,5 @@ jobs:
         with:
           version: latest
 
-      - name: CI
-        run: mage CI
+      - name: Build and test
+        run: mage build vet fmtCheck test
